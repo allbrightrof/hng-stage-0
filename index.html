@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HNG STAGE 0</title>
+    <link rel="stylesheet" href="index.css">
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+
+</head>
+<body>
+
+  <article class="profile-card" data-testid="test-profile-card" aria-labelledby="profile-name" role="article">
+
+    <figure class="profile-figure">
+      <div class="avatar" aria-hidden="true">
+        <img data-testid="test-user-avatar" id="profile-avatar" src="./images/Allbright.jpg" alt="allbright">
+      </div>
+      <figcaption class="muted"> Afolabi@allbright016</figcaption>
+    </figure>
+
+    <section class="meta" aria-label="Profile information">
+      <header>
+        <h1 id="profile-name" class="name" data-testid="test-user-name">Toyale Rofiq Afolabi</h1>
+        <p class="role">Frontend Developer</p>
+      </header>
+
+
+      <p class="bio" data-testid="test-user-bio">Frontend Developer passionate about building responsive web applications.</p>
+
+    
+      <p class="time"><strong>Current Time</strong> <span data-testid="test-user-time" id="profile-time">loading...</span></p>
+
+     
+      <nav class="social-links" aria-label="Social links">
+   <ul data-testid="test-user-social-links" class="social-icons">
+  <li data-testid="test-user-social-github">
+    <a href="https://github.com/allbrightrof" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-github"></i>
+    </a>
+  </li>
+  <li data-testid="test-user-social-twitter">
+    <a href="https://x.com/allbright016?s=21" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-twitter"></i>
+    </a>
+  </li>
+  <li data-testid="test-user-social-linkedin">
+    <a href="www.linkedin.com/in/rofiq-afolabi-760364271" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-linkedin"></i>
+    </a>
+  </li>
+</ul>
+
+      </nav>
+
+      <div class="lists" style="margin-top:14px;">
+        <section aria-labelledby="hobbies-heading" data-testid="test-user-hobbies">
+          <h4 id="hobbies-heading">Hobbies</h4> 
+          <ul>
+            <li>Football</li>
+            <li>Coding</li>
+            <li>Reading</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="dislikes-heading" data-testid="test-user-dislikes">
+          <h4 id="dislikes-heading">Dislikes</h4>
+          <ul>
+             <li>Appreciate Everything</li>
+            <li>Appreciate Everything</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+  </article>
+    <script src="index.js"></script>
+</body>
+</html>
